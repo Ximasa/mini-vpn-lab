@@ -16,4 +16,4 @@ python gui_v2.py
 
 Chọn demo và trường hợp, sau đó bấm **Chạy kiểm thử**. Các demo dùng cổng TCP 5000–5006 trên 127.0.0.1.
 
-Khóa được tạo riêng trên máy. Chạy lại `setup_keys.py` chỉ tạo khóa còn thiếu. Không đưa tệp `.key` lên GitHub.
+Khóa được tạo riêng trên máy. Chạy lại `setup_keys.py` chỉ tạo khóa còn thiếu. 
